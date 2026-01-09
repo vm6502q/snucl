@@ -36,14 +36,14 @@
 
 #include <cl_cpu_types.h>
 
-float sqrt(float x);
+// float sqrt(float x);
 float3 sqrt(float3 x);
 float2 sqrt(float2 x);
 float4 sqrt(float4 x);
 float8 sqrt(float8 x);
 float16 sqrt(float16 x);
 
-double sqrt(double x);
+// double sqrt(double x);
 double2 sqrt(double2 x);
 double3 sqrt(double3 x);
 double4 sqrt(double4 x);

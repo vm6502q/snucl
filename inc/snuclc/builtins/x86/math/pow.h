@@ -36,14 +36,14 @@
 
 #include <cl_cpu_types.h>
 
-float pow(float x, float y);
+// float pow(float x, float y);
 float2 pow(float2 x, float2 y);
 float3 pow(float3 x, float3 y);
 float4 pow(float4 x, float4 y);
 float8 pow(float8 x, float8 y);
 float16 pow(float16 x, float16 y);
 
-double pow(double x, double y);
+// double pow(double x, double y);
 double2 pow(double2 x, double2 y);
 double3 pow(double3 x, double3 y);
 double4 pow(double4 x, double4 y);
