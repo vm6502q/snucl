@@ -2692,6 +2692,10 @@ __local(::size_t size)
     LocalSpaceArg ret = { size };
     return ret;
 }
+inline LocalSpaceArg
+Local(::size_t size) {
+    return __local(size);
+}
 
 //class KernelFunctor;
 
